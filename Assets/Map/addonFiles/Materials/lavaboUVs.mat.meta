@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4450d4ae8a544474b9a918f7a84ab743
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/addonFiles/Materials/lavaboUVs.mat
+  uploadId: 770345

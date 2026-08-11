@@ -1,0 +1,311 @@
+fileFormatVersion: 2
+guid: ec3e406adc4276c4da1fc39703753c8b
+labels:
+- Prop
+ModelImporter:
+  serializedVersion: 25
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: chassis
+  - first:
+      1: 100002
+    second: clef1
+  - first:
+      1: 100004
+    second: couvert
+  - first:
+      1: 100006
+    second: //RootNode
+  - first:
+      1: 100008
+    second: portiere
+  - first:
+      1: 100010
+    second: tournevis
+  - first:
+      1: 100012
+    second: vis
+  - first:
+      4: 400000
+    second: chassis
+  - first:
+      4: 400002
+    second: clef1
+  - first:
+      4: 400004
+    second: couvert
+  - first:
+      4: 400006
+    second: //RootNode
+  - first:
+      4: 400008
+    second: portiere
+  - first:
+      4: 400010
+    second: tournevis
+  - first:
+      4: 400012
+    second: vis
+  - first:
+      23: 2300000
+    second: chassis
+  - first:
+      23: 2300002
+    second: clef1
+  - first:
+      23: 2300004
+    second: couvert
+  - first:
+      23: 2300006
+    second: portiere
+  - first:
+      23: 2300008
+    second: tournevis
+  - first:
+      23: 2300010
+    second: vis
+  - first:
+      33: 3300000
+    second: chassis
+  - first:
+      33: 3300002
+    second: clef1
+  - first:
+      33: 3300004
+    second: couvert
+  - first:
+      33: 3300006
+    second: portiere
+  - first:
+      33: 3300008
+    second: tournevis
+  - first:
+      33: 3300010
+    second: vis
+  - first:
+      43: 4300000
+    second: vis
+  - first:
+      43: 4300002
+    second: tournevis
+  - first:
+      43: 4300004
+    second: couvert
+  - first:
+      43: 4300006
+    second: clef1
+  - first:
+      43: 4300008
+    second: portiere
+  - first:
+      43: 4300010
+    second: chassis
+  - first:
+      74: 7400000
+    second: unscrew
+  - first:
+      74: 7400002
+    second: portiere
+  - first:
+      74: 7400004
+    second: devissage //// vis
+  - first:
+      74: 7400006
+    second: portiere //// vis
+  - first:
+      74: 7400008
+    second: devissage //// tournevis
+  - first:
+      74: 7400010
+    second: portiere //// tournevis
+  - first:
+      74: 7400012
+    second: devissage //// couvert
+  - first:
+      74: 7400014
+    second: portiere //// couvert
+  - first:
+      74: 7400016
+    second: devissage //// portiere
+  - first:
+      74: 7400018
+    second: portiere //// portiere
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      111: 11100000
+    second: //RootNode
+  - first:
+      111: 11100002
+    second: chassis
+  - first:
+      111: 11100004
+    second: clef1
+  - first:
+      111: 11100006
+    second: couvert
+  - first:
+      111: 11100008
+    second: portiere
+  - first:
+      111: 11100010
+    second: tournevis
+  - first:
+      111: 11100012
+    second: vis
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: unscrew
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 31
+      lastFrame: 227
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: portiere
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 249
+      lastFrame: 269
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 0.013
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 0.013
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 1
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/addonFiles/models/electricPanel.fbx
+  uploadId: 770345

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 53444151c5c9864469cbd928346e883f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Materials/Terrain/Terrain_DeadGrass.terrainlayer
+  uploadId: 770345

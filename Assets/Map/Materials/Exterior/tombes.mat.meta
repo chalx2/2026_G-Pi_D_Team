@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ef238d6ef7b76c14aa1b08531973c5e0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Materials/Exterior/tombes.mat
+  uploadId: 770345

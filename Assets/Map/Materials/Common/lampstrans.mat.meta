@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 26b56809fd5998646b38770432e3e400
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Materials/Common/lampstrans.mat
+  uploadId: 770345

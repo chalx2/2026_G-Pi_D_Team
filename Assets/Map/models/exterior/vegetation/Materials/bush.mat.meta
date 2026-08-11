@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: de730d012f5672f4db4edf1c95c8a601
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/models/exterior/vegetation/Materials/bush.mat
+  uploadId: 770345

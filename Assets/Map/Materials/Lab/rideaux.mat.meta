@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8e9abda4b51c80e4ba2d2b83a815ec0c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Materials/Lab/rideaux.mat
+  uploadId: 770345

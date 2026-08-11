@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0baba4a658c9b234882dd05ccf86c6ac
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Materials/Terrain/Terrain_dirt.terrainlayer
+  uploadId: 770345

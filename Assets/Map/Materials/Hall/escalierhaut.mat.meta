@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ce2cad9ecf85dd74c9b2b25d8efbb9ee
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Materials/Hall/escalierhaut.mat
+  uploadId: 770345

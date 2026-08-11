@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 347a5665efac9a54b947747f0447931d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Materials/Dining/buffet.mat
+  uploadId: 770345

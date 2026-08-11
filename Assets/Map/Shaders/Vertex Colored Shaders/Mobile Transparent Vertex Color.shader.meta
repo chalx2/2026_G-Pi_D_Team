@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e1f50dc041f1545edbb228f8daea22a1
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 15603
+  packageName: The Manor (Mobile Optimized)
+  packageVersion: 1.3
+  assetPath: Assets/MobileManor/Shaders/Vertex Colored Shaders/Mobile Transparent
+    Vertex Color.shader
+  uploadId: 770345

@@ -14,6 +14,8 @@ public class FirstPersonController : MonoBehaviour
 {
     [Header("이동 설정")]
     public float moveSpeed = 4f;
+    public float sprintSpeed = 7f;
+    public KeyCode sprintKey = KeyCode.LeftShift;
     public float gravity = -9.81f;
 
     [Header("시점 회전 설정")]
@@ -21,6 +23,14 @@ public class FirstPersonController : MonoBehaviour
     public float mouseSensitivity = 2f;
     public float lookUpLimit = 80f;     // 위로 볼 수 있는 최대 각도
     public float lookDownLimit = 80f;   // 아래로 볼 수 있는 최대 각도
+
+    [Header("애니메이션 연동 (선택)")]
+    public Animator animator;                 // 캐릭터 모델의 Animator
+    public string speedParamName = "Speed";    // Animator에 만든 Float 파라미터 이름
+    public float animationSmoothTime = 0.1f;   // 속도 값이 급격히 안 바뀌고 부드럽게 전환되게
+
+    private float currentAnimSpeed;
+    private float animSpeedVelocity;
 
     private CharacterController controller;
     private float verticalVelocity;
@@ -66,8 +76,12 @@ public class FirstPersonController : MonoBehaviour
         float h = Input.GetAxis("Horizontal"); // A/D
         float v = Input.GetAxis("Vertical");   // W/S
 
+        // 뒤로 걸을 때나 옆으로만 이동할 때는 뛰기를 막고 싶으면 v > 0.1f 조건을 추가해도 됨
+        bool isSprinting = Input.GetKey(sprintKey) && v > 0.1f;
+        float currentMoveSpeed = isSprinting ? sprintSpeed : moveSpeed;
+
         Vector3 move = transform.right * h + transform.forward * v;
-        move = Vector3.ClampMagnitude(move, 1f) * moveSpeed;
+        move = Vector3.ClampMagnitude(move, 1f) * currentMoveSpeed;
 
         // 중력 처리 (바닥에 붙어있으면 살짝 눌러줘서 계단 등에서 안 뜨게 함)
         if (controller.isGrounded && verticalVelocity < 0f)
@@ -79,5 +93,16 @@ public class FirstPersonController : MonoBehaviour
         move.y = verticalVelocity;
 
         controller.Move(move * Time.deltaTime);
+
+        UpdateAnimator(new Vector2(h, v).magnitude * currentMoveSpeed);
+    }
+
+    private void UpdateAnimator(float targetSpeed)
+    {
+        if (animator == null) return;
+
+        // 값이 뚝뚝 끊기지 않고 부드럽게 Blend Tree를 오가도록 스무딩 처리
+        currentAnimSpeed = Mathf.SmoothDamp(currentAnimSpeed, targetSpeed, ref animSpeedVelocity, animationSmoothTime);
+        animator.SetFloat(speedParamName, currentAnimSpeed);
     }
 }

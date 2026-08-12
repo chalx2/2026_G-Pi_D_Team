@@ -3435,12 +3435,12 @@ GameObject:
   - component: {fileID: 309960265}
   - component: {fileID: 309960264}
   m_Layer: 5
-  m_Name: TesxtCanvas
+  m_Name: TextCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &309960263
 RectTransform:
   m_ObjectHideFlags: 0
@@ -15019,7 +15019,7 @@ Transform:
   m_GameObject: {fileID: 1348454348}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.42709303, y: 1.777, z: 0.007}
+  m_LocalPosition: {x: -0.109, y: 1.732, z: 0.124}
   m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16550,11 +16550,11 @@ Transform:
   m_GameObject: {fileID: 1498681904}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 17.771637, y: 12.5424, z: -23.266237}
+  m_LocalPosition: {x: 33.635876, y: -38.07216, z: 31.04759}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1993746894}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1498681907
 MonoBehaviour:
@@ -16596,7 +16596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dac2bd40e38419449b891075c01eddb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerObject: {fileID: 0}
+  playerObject: {fileID: 1613188072}
 --- !u!1001 &1507400599
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17879,21 +17879,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1144580340544477974, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.224
+      objectReference: {fileID: 0}
     - target: {fileID: 2792499861452184002, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
       propertyPath: m_LocalScale.x
-      value: 2
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 2792499861452184002, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 2792499861452184002, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 2792499861452184002, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 12.495814
+      value: 13.27
       objectReference: {fileID: 0}
     - target: {fileID: 2792499861452184002, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
       propertyPath: m_LocalPosition.y
@@ -17935,6 +17939,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: player
       objectReference: {fileID: 0}
+    - target: {fileID: 4700641943394876169, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 296ba79264864d340b871043d2ae4320, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -17967,11 +17975,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 4
+  sprintSpeed: 7
+  sprintKey: 304
   gravity: -9.81
   cameraTransform: {fileID: 1348454353}
   mouseSensitivity: 2
   lookUpLimit: 80
   lookDownLimit: 80
+  animator: {fileID: 1613188078}
+  speedParamName: Speed
+  animationSmoothTime: 0.1
 --- !u!143 &1613188074
 CharacterController:
   m_ObjectHideFlags: 0
@@ -18000,6 +18013,11 @@ CharacterController:
 --- !u!4 &1613188077 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2792499861452184002, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
+  m_PrefabInstance: {fileID: 1613188071}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1613188078 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 4700641943394876169, guid: 2a706093cdcc8d24f8b31d830f678399, type: 3}
   m_PrefabInstance: {fileID: 1613188071}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1614422092
@@ -21264,7 +21282,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1498681906}
   - {fileID: 309960263}
   - {fileID: 1563843753}
   - {fileID: 2121983066}
@@ -23180,6 +23197,7 @@ Transform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1498681906}
   - {fileID: 1296621856}
   - {fileID: 736404780}
   - {fileID: 1437104905}

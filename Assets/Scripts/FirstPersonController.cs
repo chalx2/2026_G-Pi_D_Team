@@ -29,6 +29,14 @@ public class FirstPersonController : MonoBehaviour
     public string speedParamName = "Speed";    // Animator에 만든 Float 파라미터 이름
     public float animationSmoothTime = 0.1f;   // 속도 값이 급격히 안 바뀌고 부드럽게 전환되게
 
+    [Header("디버그용 3인칭 전환 (선택)")]
+    [Tooltip("이 키를 누르면 카메라가 캐릭터 뒤로 빠져서 애니메이션이 잘 보이는 3인칭 시점이 됩니다. 확인용이라 나중에 지워도 됩니다.")]
+    public KeyCode thirdPersonToggleKey = KeyCode.Tab;
+    public Vector3 thirdPersonOffset = new Vector3(0f, 1.6f, -3.5f);
+
+    private bool isThirdPerson;
+    private Vector3 firstPersonLocalPos;
+
     private float currentAnimSpeed;
     private float animSpeedVelocity;
 
@@ -45,12 +53,29 @@ public class FirstPersonController : MonoBehaviour
     {
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+
+        if (cameraTransform != null)
+        {
+            firstPersonLocalPos = cameraTransform.localPosition;
+        }
     }
 
     private void Update()
     {
         HandleMouseLook();
         HandleMovement();
+        HandleThirdPersonToggle();
+    }
+
+    private void HandleThirdPersonToggle()
+    {
+        if (cameraTransform == null) return;
+
+        if (Input.GetKeyDown(thirdPersonToggleKey))
+        {
+            isThirdPerson = !isThirdPerson;
+            cameraTransform.localPosition = isThirdPerson ? thirdPersonOffset : firstPersonLocalPos;
+        }
     }
 
     private void HandleMouseLook()
